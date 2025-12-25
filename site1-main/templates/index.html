@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Büyülü Orman | Ana Sayfa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #a855f7;
+            --accent: #f59e0b;
+            --glass: rgba(255, 255, 255, 0.12); /* Biraz daha belirgin cam efekti */
+            --glass-border: rgba(255, 255, 255, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Overlay silindi, sadece ana görsel kaldi */
+            background: url('/static/img/background4.jpg') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            color: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .hero-container {
+            text-align: center;
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            background: linear-gradient(to right, #818cf8, #c084fc, #f093fb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 4px 15px rgba(0, 0, 0, 0.5));
+            letter-spacing: -2px;
+            margin-bottom: 20px;
+            animation: fadeInDown 1s ease;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: #ffffff;
+            margin-bottom: 50px;
+            /* Fotoğraf üstünde okunabilirlik için gölge */
+            text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.8), 0 0 5px rgba(0,0,0,0.5);
+            animation: fadeIn 1s ease 0.3s both;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 60px;
+            animation: fadeIn 1s ease 0.6s both;
+        }
+
+        .nav-btn {
+            padding: 18px 40px;
+            border-radius: 16px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            backdrop-filter: blur(12px); /* Arkadaki fotoyu butonun altında bulandırır */
+        }
+
+        .nav-btn.primary {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .nav-btn.primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(99, 102, 241, 0.4);
+        }
+
+        .nav-btn.secondary {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            color: white;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .nav-btn.secondary:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-5px);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            animation: fadeIn 1s ease 0.9s both;
+        }
+
+        .feature-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 30px;
+            text-align: center;
+            transition: 0.4s ease;
+            backdrop-filter: blur(15px);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.15);
+            border-color: var(--secondary);
+        }
+
+        .feature-emoji {
+            font-size: 2.8rem;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .feature-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #fff;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .feature-desc {
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+        }
+
+        .user-info {
+            position: fixed;
+            top: 25px;
+            right: 25px;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 14px;
+            padding: 12px 24px;
+            font-weight: 600;
+            backdrop-filter: blur(20px);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.8rem; }
+            .subtitle { font-size: 1.1rem; }
+            .nav-buttons { flex-direction: column; }
+            body { padding-top: 100px; }
+        }
+    </style>
+</head>
+<body>
+    {% if username %}
+    <div class="user-info">
+        <span>👤 {{ username }}</span>
+        {% if role == 'admin' %}
+        <span style="color: var(--accent); font-size: 0.75rem; font-weight: 800; background: rgba(0, 0, 0, 0.3); padding: 4px 10px; border-radius: 20px; border: 1px solid var(--accent);">Admin</span>
+        {% endif %}
+    </div>
+    {% endif %}
+
+    <div class="hero-container">
+        <h1>🌲 Büyülü Orman 🌲</h1>
+        <p class="subtitle">Gizemli eşyalar ve sihirli ürünler diyarına hoş geldiniz</p>
+
+        <div class="nav-buttons">
+            <a href="/magaza" class="nav-btn primary">🛒 Mağazaya Gir</a>
+
+            {% if username %}
+                <a href="/destek" class="nav-btn secondary">🆘 Destek</a>
+                <a href="/challenge" class="nav-btn secondary">🎯 Challenge</a>
+                <a href="/my_products" class="nav-btn secondary">📦 Ürünlerim</a>
+                <a href="/logout" class="nav-btn secondary" style="color: #fda4af;">🚪 Çıkış</a>
+            {% else %}
+                <a href="/login" class="nav-btn secondary">🔑 Giriş Yap</a>
+                <a href="/register" class="nav-btn secondary">✨ Kayıt Ol</a>
+            {% endif %}
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <span class="feature-emoji">📖</span>
+                <div class="feature-title">Kadim Kitaplar</div>
+                <div class="feature-desc">2000 yıllık büyülü bilgelik ve sırlar</div>
+            </div>
+            <div class="feature-card">
+                <span class="feature-emoji">🧪</span>
+                <div class="feature-title">Sihirli İksirler</div>
+                <div class="feature-desc">Farklı alemlere kapı açan özler</div>
+            </div>
+            <div class="feature-card">
+                <span class="feature-emoji">⚔️</span>
+                <div class="feature-title">Efsanevi Silahlar</div>
+                <div class="feature-desc">Ejderha çeliğinden dövülmüş ekipmanlar</div>
+            </div>
+            <div class="feature-card">
+                <span class="feature-emoji">🐉</span>
+                <div class="feature-title">Büyülü Yaratıklar</div>
+                <div class="feature-desc">Sizinle bağ kuracak sadık yoldaşlar</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

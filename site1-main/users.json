@@ -1,0 +1,101 @@
+{
+  "arda": {
+    "password": "scrypt:32768:8:1$Pw4w3NHEnqdYNvZL$b7e06a6f3130e2ecba00c911938be6ad990699b9d7c6c3be285fd61c84fc36431c30eee53df63d31163ab653155d12fcef39dff511b82174a90c8fe94461895c",
+    "role": "user",
+    "banned": false,
+    "active": true,
+    "created_at": "24.12.2025 23:18",
+    "avatar": "20cb071a65ec4c24b2235f99ed288e0a.jpeg"
+  },
+  "qarda1x": {
+    "password": "scrypt:32768:8:1$S6GzXhC4EgikvNUO$611dcc2623ea9cd2afb7e5c25424479f9e3a96f169227c031350d1d60b9fa0cb186c7294cd93f536169e4fd1fb3a66edc6f3914258370f392eeed63bea2ff61f",
+    "role": "user",
+    "banned": false,
+    "active": true,
+    "created_at": "24.12.2025 23:19",
+    "avatar": null
+  },
+  "arda83": {
+    "password": "scrypt:32768:8:1$nImmUJh3NIAlDOVq$828cd931bc7ab4703c12bb39aead9e40b8027a7ce92ec65824e30ae91bae09bff0c442e6b97d5380619d1347812ef3318ba71d33114cdedb7f5272169b20fd0f",
+    "role": "admin",
+    "banned": false,
+    "active": true,
+    "created_at": "24.12.2025 23:23",
+    "avatar": null
+  },
+  "ardazzz": {
+    "password": "scrypt:32768:8:1$xIcffZJ28GCoqwvV$1e37dd9dc80413f5cfc8aaaa027dc0ad8ebdaadac09d33476f846e754e91e71ac802e31de3053222295b7c7424214677dc99ce47f8a2db997f096ee1e7e2f4fb",
+    "role": "user",
+    "banned": false,
+    "active": true,
+    "created_at": "24.12.2025 23:25",
+    "avatar": null
+  },
+  "arda73": {
+    "password": "scrypt:32768:8:1$iFWR4k1bpMfOmJXw$994d86441b3ed3504f59c557c9829c65f59597661c03e825c8d6e6d8f130bb90b3b090d7bd35047eba7e85f6e744409a3be0eb8fa0a25a02ee9e70350fc4cfad",
+    "role": "admin",
+    "banned": false,
+    "active": true,
+    "created_at": "2025-12-25 18:34:40",
+    "avatar": "4bc718c556dc4e0ba6cc73407ab0188f.jpg"
+  },
+  "asdf": {
+    "password": "scrypt:32768:8:1$g5g1J0ZaH95p2DAu$504daf3d6b087f866a1fe818e46567233a016c7586abbc6b6a4eb05c9648734e2f0bac1c15f0afd373d2fea22bdda35f437c78a897a30ded23e39f8e661a9882",
+    "role": "user",
+    "banned": false,
+    "active": true,
+    "created_at": "2025-12-25 19:25:34"
+  },
+  "ferbod279@gmail.com": {
+    "password": "scrypt:32768:8:1$nKw4uglnskFvzwU2$ccb7df01bd790a1ae2090f0b27ba15d5904959d4ca57da8689821b29b2075b3a99af915f18f2e986ece81694a79f0fd7ee37c30dff90e4cffecfefc80ae385f8",
+    "role": "admin",
+    "banned": false,
+    "active": true,
+    "created_at": "2025-12-25 19:43:02"
+  },
+  "hah": {
+    "password": "scrypt:32768:8:1$S2DogoOh0XqBW9rN$544a064d06f7910b5bf2bc0b9e67f5b1e90185f044f62f1cc39972c168d971d08bb2c7ab010c0a1b40d78a772b0e9be9542586bdc79fc4bac7d0a60b92fef310",
+    "role": "admin",
+    "banned": false,
+    "active": true,
+    "created_at": "2025-12-25 19:44:05"
+  },
+  "mehmet": {
+    "password": "scrypt:32768:8:1$RFyLzyfs2KpuqOrY$0be09f0c31a57e8721c91330501f23999e9f125a781d216a9767733786759c95f78fbd39afa70222c0b2dcd45a1d76399ab698aac7099bc76f3fdaa432ac4207",
+    "role": "admin",
+    "banned": false,
+    "active": true,
+    "created_at": "2025-12-25 21:04:53"
+  },
+  "ahmet": {
+    "password": "scrypt:32768:8:1$2JAfggQmJADRG0cz$1b98c6d8acea2e40a1de7e6899b0038df71f6b096ad3f0c4855c69813202668718f51643bee2414dce5c5e58cecdfa0250d218b51113cb87267b8449ab41df11",
+    "role": "admin",
+    "banned": false,
+    "active": true,
+    "created_at": "2025-12-25 21:08:05",
+    "avatar": "5e504733843d4b299db2526c804f2498.jpg"
+  },
+  "mahmut": {
+    "password": "scrypt:32768:8:1$pDWksTqqbYDefyBj$b182b95b42affa468faa97af5b12d80b729262625cc66df0691dbc56dc60734303991f1b0437771aa5046203d7c36d064ef5ee3744738f4f3dc17474a68af592",
+    "role": "user",
+    "banned": false,
+    "active": true,
+    "created_at": "2025-12-25 21:12:26"
+  },
+  "emre": {
+    "password": "scrypt:32768:8:1$HulcgQEiAckVKxDE$a1a28380af15c88a419533108aeedf6308c306071c4e12828a9bbd6d234c49be7e1d794f5f0a6b6c30517d494d10e6cc1ba11229d14ae401fdafc7bfe849308b",
+    "role": "admin",
+    "banned": false,
+    "active": true,
+    "created_at": "2025-12-25 21:17:43",
+    "avatar": "339456a958ae432386daa5be7a2fcc38.jpg"
+  },
+  "mahmut1": {
+    "password": "scrypt:32768:8:1$zF8cSpKFknTMNFD9$cc72c5a5d93c671c4601f014f69682b253168dc0b42ab2e97d5498665c8bd3ca81f6b780efd4e782931b0f27f291b8126a1a46ffa98c646de30fc912a170fd51",
+    "role": "user",
+    "banned": false,
+    "active": true,
+    "created_at": "2025-12-25 21:22:47",
+    "avatar": "473366dbfd5f42ee9ca09ad37d5976b6.png"
+  }
+}

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mistik Sonuç</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+        :root {
+            --primary-glow: rgba(129, 140, 248, 0.4);
+            --secondary-glow: rgba(168, 85, 247, 0.4);
+            --glass-bg: rgba(15, 23, 42, 0.6);
+            --gold: #fbbf24;
+        }
+
+        body {
+            background: radial-gradient(circle at 0% 0%, #1e1b4b 0%, #0f172a 50%, #020617 100%);
+            color: #f8fafc;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        /* Arka Plan Hareketli Işıklar */
+        .bg-glow-1 {
+            position: absolute;
+            top: -10%; left: -10%;
+            width: 40vw; height: 40vw;
+            background: var(--primary-glow);
+            filter: blur(120px);
+            border-radius: 50%;
+            z-index: -1;
+            animation: pulse 8s infinite alternate;
+        }
+
+        .bg-glow-2 {
+            position: absolute;
+            bottom: -10%; right: -10%;
+            width: 35vw; height: 35vw;
+            background: var(--secondary-glow);
+            filter: blur(120px);
+            border-radius: 50%;
+            z-index: -1;
+            animation: pulse 10s infinite alternate-reverse;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.5; }
+            100% { transform: scale(1.2); opacity: 0.8; }
+        }
+
+        /* Cam Kart Efekti */
+        .result-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(25px) saturate(180%);
+            -webkit-backdrop-filter: blur(25px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 50px 40px;
+            border-radius: 40px;
+            text-align: center;
+            max-width: 420px;
+            width: 85%;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+            position: relative;
+            animation: slideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(40px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 30px;
+            letter-spacing: -1px;
+            background: linear-gradient(to bottom, #fff, #94a3b8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Puan Kutusu */
+        .score-box {
+            margin: 30px 0;
+            position: relative;
+        }
+
+        .score-label {
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: #94a3b8;
+        }
+
+        .score-number {
+            font-size: 4.5rem;
+            font-weight: 800;
+            color: #fff;
+            line-height: 1;
+            margin: 10px 0;
+            text-shadow: 0 0 30px rgba(129, 140, 248, 0.6);
+            display: block;
+        }
+
+        /* Altın Ödülü */
+        .reward {
+            background: rgba(251, 191, 36, 0.08);
+            border: 1px solid rgba(251, 191, 36, 0.2);
+            padding: 14px;
+            border-radius: 20px;
+            color: var(--gold);
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 35px;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .reward:hover {
+            background: rgba(251, 191, 36, 0.15);
+            transform: translateY(-2px);
+        }
+
+        /* Butonlar */
+        .btn-leaderboard {
+            display: block;
+            text-decoration: none;
+            padding: 18px;
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+            color: white;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.4);
+            margin-bottom: 20px;
+        }
+
+        .btn-leaderboard:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 35px -5px rgba(168, 85, 247, 0.5);
+            filter: brightness(1.15);
+        }
+
+        .link-back {
+            display: inline-block;
+            color: #64748b;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .link-back:hover {
+            color: #e2e8f0;
+        }
+
+        /* Küçük parıltılar */
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            filter: blur(1px);
+            animation: twinkle 2s infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.5); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+
+    <div class="result-card">
+        <h1>Mistik Görev Tamamlandı</h1>
+        
+        <div class="score-box">
+            <span class="score-label">Toplanan Bilgelik</span>
+            <strong class="score-number">{{ score }}</strong>
+        </div>
+
+        {% for r in results %}
+<div>
+    <strong>{{ r.question }}</strong><br>
+    Senin cevabın: {{ r.user_answer }}<br>
+    Doğru cevap: {{ r.correct_answer }}<br>
+    {% if r.is_correct %}
+        ✅ Doğru
+    {% else %}
+        ❌ Yanlış
+    {% endif %}
+</div>
+<hr>
+{% endfor %}
+
+
+        <div class="reward">
+            <span style="font-size: 1.4rem;">🪙</span>
+            <span>+50 Altın hazineye eklendi</span>
+        </div>
+
+        <a href="/challenge/leaderboard" class="btn-leaderboard">
+            🏆 LİDERLİK TABLOSU
+        </a>
+
+        <a href="/magaza" class="link-back">← Mağazaya Dön</a>
+    </div>
+
+</body>
+</html>

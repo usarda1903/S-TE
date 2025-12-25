@@ -1,0 +1,100 @@
+{
+  "ardazzz": [],
+  "arda73": [
+    {
+      "id": "33968166-51c3-40ea-b2b8-bbdebc05b40e",
+      "from": "user",
+      "text": "selam",
+      "time": "25.12.2025 18:35",
+      "read": true
+    },
+    {
+      "from": "admin",
+      "text": "naber",
+      "time": "25.12.2025 18:35",
+      "read": true
+    },
+    {
+      "id": "10c03a14-b558-49a1-bedb-0e8b15a417cd",
+      "from": "user",
+      "text": "iyisen\r\n",
+      "time": "25.12.2025 20:40",
+      "read": true
+    },
+    {
+      "id": "8d3d2f7f-8449-40d2-b27a-799ccd098995",
+      "from": "user",
+      "text": "aaa",
+      "time": "25.12.2025 20:42",
+      "read": true,
+      "reply": "aaa",
+      "answered": true,
+      "answered_at": "2025-12-25 20:49:39"
+    },
+    {
+      "from": "admin",
+      "text": "aa",
+      "time": "25.12.2025 21:01",
+      "read": true
+    }
+  ],
+  "asdf": [],
+  "hah": [
+    {
+      "id": "48db0861-f731-4d75-9e91-f8bcd9a6ffd1",
+      "from": "user",
+      "text": "fah\r\n",
+      "time": "25.12.2025 20:13",
+      "read": true
+    }
+  ],
+  "mehmet": [
+    {
+      "id": "8bb45548-74f6-4e9a-a21a-95471cf14420",
+      "from": "user",
+      "text": "Hata Alıyorum",
+      "time": "25.12.2025 21:05",
+      "read": true
+    }
+  ],
+  "ahmet": [
+    {
+      "id": "5ab4e42b-bb06-4861-8a5c-dbad673dab37",
+      "from": "user",
+      "text": "Hata Alıyorum",
+      "time": "25.12.2025 21:09",
+      "read": true
+    },
+    {
+      "from": "admin",
+      "text": "Anladım",
+      "time": "25.12.2025 21:10",
+      "read": true
+    }
+  ],
+  "mahmut": [],
+  "emre": [
+    {
+      "id": "7f0e7bc7-aaf3-4b48-9e0e-ec7bdca4db9c",
+      "from": "user",
+      "text": "Şikayet",
+      "time": "25.12.2025 21:19",
+      "read": true
+    },
+    {
+      "from": "admin",
+      "text": "Nasıl Yardımcı Olabilir",
+      "time": "25.12.2025 21:19",
+      "read": true
+    }
+  ],
+  "mahmut1": [
+    {
+      "id": "6ecb8bf1-a832-46bc-a608-d1871dcb4c63",
+      "from": "user",
+      "text": "Yardım",
+      "time": "25.12.2025 21:23",
+      "read": true
+    }
+  ]
+}

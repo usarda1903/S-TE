@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mistik Enerji Tükendi</title>
+    <style>
+        /* Modern & Mistik Font */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            /* Mistik Mağaza Teması: Derin Lacivert ve Mor Gradient */
+            background: radial-gradient(circle at top right, #2e1065, #1e1b4b, #020617);
+            background-attachment: fixed;
+            color: #e2e8f0;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Cam Efekti (Glassmorphism) Kartı */
+        .limit-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 50px 40px;
+            border-radius: 40px;
+            max-width: 450px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8), 
+                        inset 0 0 20px rgba(139, 92, 246, 0.1);
+            animation: float 6s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Mistik İkon Alanı */
+        .icon-circle {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(239, 68, 68, 0.2));
+            border: 2px solid rgba(139, 92, 246, 0.4);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 30px;
+            font-size: 45px;
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.3);
+            filter: drop-shadow(0 0 10px rgba(239, 68, 68, 0.5));
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            background: linear-gradient(to bottom, #fff, #a5b4fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        p {
+            color: #94a3b8;
+            font-size: 1rem;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        /* Buton Grubu */
+        .action-area {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            text-decoration: none;
+            padding: 14px 24px;
+            border-radius: 16px;
+            font-weight: 600;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            font-size: 0.95rem;
+        }
+
+        /* Birincil Buton (Liderlik) */
+        .btn-primary {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: white;
+            border: none;
+            box-shadow: 0 10px 20px -5px rgba(99, 102, 241, 0.5);
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.03);
+            box-shadow: 0 15px 25px -5px rgba(99, 102, 241, 0.7);
+        }
+
+        /* İkincil Buton (Mağazaya Dön) */
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: #cbd5e1;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Alt Bilgi Yazısı */
+        .timer-info {
+            margin-top: 30px;
+            font-size: 0.75rem;
+            color: #6366f1;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="limit-card">
+        <div class="icon-circle">✌️</div>
+        
+        <h1>Bugünlük Hakkını Kullandın!</h1>
+        
+        <p>Görünüşe göre bugünlük mistik sınırına ulaştın. Yarın güneş doğduğunda kadim güçlerin tekrar seninle olacak.</p>
+
+        <div class="action-area">
+            <a href="/challenge/leaderboard" class="btn btn-primary">
+                🏆 Liderlik Tablosuna Göz At
+            </a>
+            
+            <a href="/magaza" class="btn btn-secondary">
+                🔮 Mağazaya Geri Dön
+            </a>
+        </div>
+
+        <div class="timer-info">Yarın Tekrar Gel</div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,257 @@
+{
+    "qarda1x": {
+        "balance": 970.01,
+        "cards": [],
+        "transactions": [
+            {
+                "type": "Al\u0131\u015fveri\u015f",
+                "amount": -29.99,
+                "date": "24.12.2025 23:19"
+            }
+        ]
+    },
+    "434a509b-441b-45df-95f8-9e9ce7e2f21e": {
+        "balance": 100.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-24 23:20:22"
+            },
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-24 23:21:34"
+            }
+        ]
+    },
+    "966ca221-0003-4518-b10e-add6e200f682": {
+        "balance": 50.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-24 23:26:36"
+            }
+        ]
+    },
+    "ardazzz": {
+        "balance": 1000.0,
+        "cards": [],
+        "transactions": []
+    },
+    "3d9a708de36d44f2fa69a053cdf1a9ac": {
+        "balance": 50.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 16:50:36"
+            }
+        ]
+    },
+    "arda": {
+        "balance": 908.03,
+        "transactions": [
+            {
+                "type": "deposit",
+                "amount": 1000.0,
+                "date": "25.12.2025 18:21",
+                "description": "Para Yat\u0131rma"
+            },
+            {
+                "type": "Al\u0131\u015fveri\u015f",
+                "amount": -70.98,
+                "date": "25.12.2025 18:21"
+            },
+            {
+                "type": "Al\u0131\u015fveri\u015f",
+                "amount": -20.99,
+                "date": "25.12.2025 18:28"
+            }
+        ]
+    },
+    "a7f7a4fe42c505a0b1df0b4850418e79": {
+        "balance": 50.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 18:33:40"
+            }
+        ]
+    },
+    "be802a6ca6418aeb6bc06a49d58a05bd": {
+        "balance": 150.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 18:36:33"
+            },
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 18:48:14"
+            },
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 18:55:06"
+            }
+        ]
+    },
+    "arda73": {
+        "balance": 70.01,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 20:13:40"
+            },
+            {
+                "amount": 50,
+                "description": "Challenge Oyun \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 20:22:36"
+            },
+            {
+                "type": "Al\u0131\u015fveri\u015f",
+                "amount": -29.99,
+                "date": "25.12.2025 20:24"
+            }
+        ]
+    },
+    "b66d1ffac596f89c125e147e5d89ea8a": {
+        "balance": 100.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 19:13:23"
+            },
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 19:18:43"
+            }
+        ]
+    },
+    "28ed784842f47435c2ecbc6c351e057d": {
+        "balance": 50.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 20:13:40"
+            }
+        ]
+    },
+    "2122c3b70c57a5539211559e079da5b6": {
+        "balance": 0.0,
+        "transactions": []
+    },
+    "asdf": {
+        "balance": 50.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyunu \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 19:37:34"
+            }
+        ]
+    },
+    "683a7eece2263acfbbddd1eaf97b1df3": {
+        "balance": 0.0,
+        "transactions": []
+    },
+    "hah": {
+        "balance": 50.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyun \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 20:23:02"
+            }
+        ]
+    },
+    "mehmet": {
+        "balance": 50.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyun \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 21:06:04"
+            }
+        ]
+    },
+    "ff136fff355ae09d3d5d9ead1cad1f68": {
+        "balance": 0.0,
+        "transactions": []
+    },
+    "ahmet": {
+        "balance": 25.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyun \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 21:10:36"
+            },
+            {
+                "type": "Al\u0131\u015fveri\u015f",
+                "amount": -25.0,
+                "date": "25.12.2025 21:11"
+            }
+        ]
+    },
+    "c55d695060eaaa70b92f18a71cffc601": {
+        "balance": 0.0,
+        "transactions": []
+    },
+    "mahmut": {
+        "balance": 50.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyun \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 21:13:25"
+            }
+        ]
+    },
+    "406f6e3674a935a236e281be6f38f7e8": {
+        "balance": 0.0,
+        "transactions": []
+    },
+    "emre": {
+        "balance": 5.010000000000005,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyun \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 21:20:32"
+            },
+            {
+                "type": "Al\u0131\u015fveri\u015f",
+                "amount": -44.989999999999995,
+                "date": "25.12.2025 21:21"
+            }
+        ]
+    },
+    "370e9f51a1c23ecfba1506c1f7caf622": {
+        "balance": 0.0,
+        "transactions": []
+    },
+    "mahmut1": {
+        "balance": 50.0,
+        "transactions": [
+            {
+                "amount": 50,
+                "description": "Challenge Oyun \u00d6d\u00fcl\u00fc",
+                "date": "2025-12-25 21:23:54"
+            }
+        ]
+    },
+    "bfc5ab5f1a31e1ec30c72d662e84b267": {
+        "balance": 0.0,
+        "transactions": []
+    }
+}

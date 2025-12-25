@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banka Hesabım | Mystical Bank</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #a855f7;
+            --accent: #f59e0b;
+            --success: #10b981;
+            --danger: #ef4444;
+            --bg-dark: #0f172a;
+            --glass: rgba(255, 255, 255, 0.03);
+            --glass-heavy: rgba(255, 255, 255, 0.07);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Mistik Gradyan Arkaplan */
+            background: radial-gradient(circle at top right, #1e1b4b, #0f172a 80%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            color: #f8fafc;
+            padding: 20px;
+        }
+
+        /* Navigasyon Çubuğu */
+        .top-bar {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            padding: 15px 40px;
+            background: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--glass-border);
+            z-index: 1000;
+        }
+
+        .top-bar a {
+            color: #cbd5e1;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 12px;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .top-bar a:hover {
+            background: var(--glass-heavy);
+            color: white;
+            box-shadow: 0 0 15px rgba(99, 102, 241, 0.2);
+        }
+
+        /* Ana Konteyner */
+        .container {
+            max-width: 1100px;
+            margin: 120px auto 40px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(to right, #818cf8, #c084fc, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #94a3b8;
+            margin-bottom: 50px;
+            font-weight: 300;
+        }
+
+        /* Grid Sistemi */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        /* Cam Kartlar */
+        .card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 28px;
+            padding: 35px;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        /* Bakiye Kutusu */
+        .balance-box {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            padding: 40px 20px;
+            border-radius: 22px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 25px rgba(99, 102, 241, 0.3);
+        }
+
+        .balance {
+            font-size: 3.5rem;
+            font-weight: 800;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .balance-label {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+            opacity: 0.9;
+        }
+
+        /* Form Elemanları */
+        label {
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-bottom: 8px;
+            display: block;
+            color: #94a3b8;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px 18px;
+            border-radius: 15px;
+            border: 1px solid var(--glass-border);
+            background: rgba(0, 0, 0, 0.3);
+            color: white;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            transition: border-color 0.3s;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        button {
+            width: 100%;
+            padding: 16px;
+            border-radius: 15px;
+            border: none;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-success {
+            background: linear-gradient(to right, #10b981, #059669);
+            color: white;
+            box-shadow: 0 5px 15px rgba(16, 185, 129, 0.2);
+        }
+
+        .btn-success:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.4);
+        }
+
+        /* İşlem Geçmişi */
+        .transaction-list {
+            max-height: 450px;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+
+        .transaction-list::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        .transaction-list::-webkit-scrollbar-thumb {
+            background: var(--glass-border);
+            border-radius: 10px;
+        }
+
+        .transaction {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px;
+            margin-bottom: 12px;
+            border-radius: 16px;
+            border: 1px solid var(--glass-border);
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .transaction:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .t-info strong {
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .t-info small {
+            color: #64748b;
+        }
+
+        .positive { color: var(--success); font-weight: 800; }
+        .negative { color: var(--danger); font-weight: 800; }
+
+        /* Mesajlar */
+        .alert {
+            text-align: center;
+            background: rgba(245, 158, 11, 0.1);
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            padding: 12px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="top-bar">
+    <a href="/magaza">← Mağazaya Dön</a>
+    <a href="/profil">👤 Profilim</a>
+</div>
+
+<div class="container">
+    <h1>🏦 Mystical Bank</h1>
+    <p class="subtitle">Altınlarınızı güvenle saklayın ve yönetin</p>
+
+    {% if message %}
+        <div class="alert">
+            ✨ {{ message }}
+        </div>
+    {% endif %}
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="balance-box">
+                <span class="balance">{{ "%.2f"|format(account.balance) }} 🪙</span>
+                <span class="balance-label">Kullanılabilir Bakiye</span>
+            </div>
+        <div class="card">
+            <h2 style="margin-bottom: 20px;">📊 İşlem Kayıtları</h2>
+
+            <div class="transaction-list">
+                {% if account.transactions %}
+                    {% for t in account.transactions|reverse %}
+                    <div class="transaction">
+                        <div class="t-info">
+                            <strong>{{ t.description }}</strong>
+                            <small>{{ t.date }}</small>
+                        </div>
+                        <div class="{{ 'positive' if t.amount > 0 else 'negative' }}">
+                            {{ '+' if t.amount > 0 else '' }}{{ "%.2f"|format(t.amount) }} 🪙
+                        </div>
+                    </div>
+                    {% endfor %}
+                {% else %}
+                    <p style="text-align: center; color: #64748b; margin-top: 20px;">
+                        Henüz bir işlem gerçekleştirilmedi.
+                    </p>
+                {% endif %}
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
